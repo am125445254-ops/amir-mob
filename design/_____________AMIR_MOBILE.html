@@ -1,0 +1,1091 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پنل کاربری — AMIR MOBILE | امیر موبایل</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b27871d453e4b06c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0F172A',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'discount': '#DC2626',
+        'on-discount': '#FFFFFF',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4D5B94',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E0E7FF',
+        'light-on-secondary-container': '#1E3A8A',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A73400',
+        'light-on-tertiary-container': '#FFC9B7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#0F172A',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#93C5FD',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Top Trust & Promo Bar -->
+  <div class="bg-navy text-light-inverse-on-surface py-gutter-xs px-page-margin">
+    <div class="max-w-[1360px] mx-auto flex items-center justify-between text-body-sm">
+      <div class="flex items-center gap-gutter-md">
+        <span class="flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[16px] text-light-inverse-primary" aria-hidden="true">verified</span>
+          <span data-design-text-token="body-sm">تضمین اصالت کالا و رجیستری قانونی همتا</span>
+        </span>
+        <span class="hidden md:inline text-light-outline">|</span>
+        <span class="hidden md:flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[16px] text-light-inverse-primary" aria-hidden="true">local_shipping</span>
+          <span data-design-text-token="body-sm">ارسال اکسپرس همان روز در تهران و تحویل سریع سراسر کشور</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <span data-design-text-token="body-sm">مشاوره خرید تخصصی: ۰۲۱-۸۸۰۰۴۵۰۰</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Header (Shared App Shell) -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-[1360px] mx-auto px-page-margin">
+      <div class="py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <!-- Brand Logo -->
+        <a href="../home/Home.html" class="flex items-center gap-gutter-sm shrink-0">
+          <div class="w-11 h-11 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="6" y="2" width="12" height="20" rx="2.5" stroke="currentColor" stroke-width="2"></rect>
+              <path d="M10 5H14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+              <circle cx="12" cy="18.5" r="1" fill="currentColor"></circle>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary leading-tight tracking-tight">AMIR MOBILE</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">امیر موبایل | مرجع تخصصی گوشی</span>
+          </div>
+        </a>
+
+        <!-- Searchbar -->
+        <form id="header-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative flex-1 max-w-2xl">
+          <div class="flex items-center w-full bg-light-surface-container rounded-md px-gutter-md py-gutter-sm border border-transparent focus-within:border-light-primary focus-within:bg-light-surface-container-lowest transition-colors duration-state-change">
+            <button type="submit" aria-label="جستجو" class="text-light-on-surface-variant hover:text-light-primary ml-gutter-sm flex items-center">
+              <span class="material-symbols-outlined text-[22px]">search</span>
+            </button>
+            <input type="search" aria-label="جستجو در امیر موبایل" placeholder="جستجو در امیر موبایل (مثلاً آیفون ۱۷ پرو مکس، گلکسی S26، پوکو X8)..." class="w-full bg-transparent border-0 p-0 text-body-md text-light-on-surface placeholder:text-light-outline focus:ring-0">
+          </div>
+        </form>
+
+        <!-- Header User & Cart Actions -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="#auth-gate" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">account_circle</span>
+            <span id="header-user-label" data-design-text-token="label-lg" class="font-label text-label-lg">ورود | ثبت‌نام</span>
+          </a>
+
+          <button type="button" data-panel-link="wishlist" aria-label="علاقه‌مندی‌ها" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary hover:border-light-primary transition-colors">
+            <span class="material-symbols-outlined text-[20px]">favorite</span>
+            <span id="header-wishlist-badge" class="absolute -top-1 -left-1 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary text-[11px] font-label tabular-nums">۲</span>
+          </button>
+
+          <div class="relative">
+            <button id="cart-toggle-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" aria-expanded="false" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-10 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_cart</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">سبد خرید</span>
+              <span id="cart-count-badge" class="inline-flex items-center justify-center min-w-6 h-5 px-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm tabular-nums">۰</span>
+            </button>
+
+            <div id="mini-cart-popover" hidden class="absolute top-full left-0 mt-gutter-xs w-96 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md z-50">
+              <div class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant mb-gutter-sm">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-navy">سبد خرید شما</span>
+                <span id="mini-cart-total-items" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">۰ کالا</span>
+              </div>
+              <div id="mini-cart-empty" class="py-gutter-lg flex flex-col items-center justify-center gap-gutter-xs text-center">
+                <span class="material-symbols-outlined text-[36px] text-light-outline" aria-hidden="true">shopping_bag</span>
+                <p data-design-text-token="title-md" class="font-title text-title-md text-navy">سبد خرید شما خالی است</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">محصولات مورد نظر خود را از فروشگاه اضافه کنید.</p>
+              </div>
+              <div id="mini-cart-items" hidden class="flex flex-col gap-gutter-sm max-h-64 overflow-y-auto mb-gutter-md"></div>
+              <div id="mini-cart-footer" hidden class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">مبلغ قابل پرداخت:</span>
+                  <span id="mini-cart-total-price" data-design-text-token="title-md" class="font-title text-title-md text-navy tabular-nums">۰ تومان</span>
+                </div>
+                <button type="button" id="checkout-btn" class="w-full py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+                  <span data-design-text-token="label-lg">ادامه و ثبت سفارش</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lower Navigation Row -->
+      <nav aria-label="منوی اصلی فروشگاه" class="py-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+        <ul class="flex items-center gap-gutter-lg">
+          <li>
+            <a href="../home/Home.html" class="flex items-center gap-gutter-xs font-label text-label-lg text-navy hover:text-light-primary py-gutter-xs">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">storefront</span>
+              <span data-design-text-token="label-lg">صفحه اصلی فروشگاه</span>
+            </a>
+          </li>
+          <li>
+            <a href="../home/Home.html#amazing-offers" class="flex items-center gap-gutter-xs font-label text-label-lg text-discount hover:text-light-primary py-gutter-xs">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">local_offer</span>
+              <span data-design-text-token="label-lg">پیشنهاد شگفت‌انگیز</span>
+            </a>
+          </li>
+          <li>
+            <a href="../home/Home.html#best-sellers" class="flex items-center gap-gutter-xs font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-gutter-xs">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">local_fire_department</span>
+              <span data-design-text-token="body-md">پرفروش‌ترین گوشی‌ها</span>
+            </a>
+          </li>
+          <li>
+            <a href="../home/Home.html#compare-section" class="flex items-center gap-gutter-xs font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-gutter-xs">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">compare_arrows</span>
+              <span data-design-text-token="body-md">مقایسه گوشی‌ها</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">location_on</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">ارسال به تهران</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- User Panel Main Workspace -->
+  <main class="flex-1 max-w-[1360px] w-full mx-auto px-page-margin py-gutter-lg">
+
+    <!-- Phone Number & OTP Login Gate -->
+    <section id="auth-gate" aria-label="ورود با شماره موبایل" class="max-w-lg mx-auto my-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex flex-col items-center text-center gap-gutter-xs pb-gutter-sm border-b border-light-outline-variant">
+          <div class="w-12 h-12 rounded-md bg-light-secondary-container text-light-primary flex items-center justify-center mb-gutter-xs">
+            <span class="material-symbols-outlined text-[26px]" aria-hidden="true">smartphone</span>
+          </div>
+          <h1 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">ورود یا ثبت‌نام در امیر موبایل</h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">برای ورود به پنل کاربری و پیگیری سفارش‌ها، شماره موبایل خود را وارد کنید.</p>
+        </div>
+
+        <!-- Step 1: Enter Phone Number -->
+        <form id="auth-phone-form" class="flex flex-col gap-gutter-md" novalidate>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="auth-phone-input" data-design-text-token="label-md" class="font-label text-label-md text-navy">شماره موبایل</label>
+            <div class="flex items-center rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-sm focus-within:border-light-primary focus-within:bg-light-surface-container-lowest transition-colors">
+              <span class="material-symbols-outlined text-[20px] text-light-outline ml-gutter-xs" aria-hidden="true">call</span>
+              <input id="auth-phone-input" type="tel" inputmode="numeric" dir="ltr" maxlength="11" placeholder="09123456789" class="w-full bg-transparent border-0 py-gutter-sm text-body-md text-navy placeholder:text-light-outline focus:ring-0 tabular-nums text-left">
+            </div>
+            <p id="auth-phone-error" hidden class="font-body text-body-sm text-discount">لطفاً شماره موبایل معتبر ۱۱ رقمی (شروع با ۰۹) وارد کنید.</p>
+          </div>
+
+          <button type="submit" class="w-full py-gutter-sm min-h-10 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg flex items-center justify-center gap-gutter-xs transition-colors">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">sms</span>
+            <span>دریافت کد تایید</span>
+          </button>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-center">
+            ورود شما به معنای پذیرش قوانین و حریم خصوصی امیر موبایل است.
+          </p>
+        </form>
+
+        <!-- Step 2: Enter OTP Code -->
+        <form id="auth-otp-form" hidden class="flex flex-col gap-gutter-md" novalidate>
+          <div class="flex items-center justify-between bg-light-surface-container-low rounded p-gutter-sm border border-light-outline-variant">
+            <span class="font-body text-body-sm text-light-on-surface-variant">
+              کد تایید به شماره <strong id="auth-otp-phone-display" class="text-navy font-label tabular-nums">۰۹۱۲۳۴۵۶۷۸۹</strong> ارسال شد
+            </span>
+            <button type="button" id="auth-change-phone-btn" class="font-label text-label-sm text-light-primary hover:underline shrink-0">اصلاح شماره</button>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="auth-otp-input" data-design-text-token="label-md" class="font-label text-label-md text-navy">کد تایید ۵ رقمی</label>
+            <input id="auth-otp-input" type="text" inputmode="numeric" dir="ltr" maxlength="5" placeholder="- - - - -" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-headline-sm font-mono text-navy text-center tracking-widest focus:border-light-primary focus:bg-light-surface-container-lowest focus:ring-0 tabular-nums">
+            <p id="auth-otp-error" hidden class="font-body text-body-sm text-discount">کد تایید ۵ رقمی را به‌درستی وارد کنید.</p>
+          </div>
+
+          <div class="flex items-center justify-between text-body-sm">
+            <span id="auth-otp-timer-wrap" class="text-light-on-surface-variant tabular-nums">ارسال مجدد کد تا <strong id="auth-otp-timer" class="text-navy">۰۲:۰۰</strong></span>
+            <button type="button" id="auth-resend-btn" hidden class="font-label text-label-sm text-light-primary hover:underline">ارسال مجدد کد تایید</button>
+          </div>
+
+          <button type="submit" class="w-full py-gutter-sm min-h-10 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg flex items-center justify-center gap-gutter-xs transition-colors">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified_user</span>
+            <span>تایید و ورود به پنل کاربری</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Trust Benefits -->
+      <div class="grid grid-cols-3 gap-gutter-sm">
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col items-center text-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">verified</span>
+          <span class="font-label text-label-md text-navy">رجیستری همتا</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">تضمین اصالت ۱۸ ماهه</span>
+        </div>
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col items-center text-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">local_shipping</span>
+          <span class="font-label text-label-md text-navy">ارسال اکسپرس</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">تحویل فوری در تهران</span>
+        </div>
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col items-center text-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">support_agent</span>
+          <span class="font-label text-label-md text-navy">پشتیبانی تخصصی</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">مشاوره خرید موبایل</span>
+        </div>
+      </div>
+    </section>
+
+    <div id="user-panel-workspace" hidden class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- Sidebar Navigation (3 Columns) -->
+      <aside class="lg:col-span-3 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
+        <!-- User Identity Card -->
+        <div class="flex items-center gap-gutter-sm pb-gutter-md border-b border-light-outline-variant">
+          <div class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-lg shrink-0">ا</div>
+          <div class="flex-1 min-w-0">
+            <h2 id="sidebar-user-name" data-design-text-token="title-md" class="font-title text-title-md text-navy truncate">امیرحسین رضایی</h2>
+            <p id="sidebar-user-phone" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">۰۹۱۲۳۴۵۶۷۸۹</p>
+          </div>
+          <button type="button" data-panel-tab="profile" aria-label="ویرایش پروفایل" class="text-light-primary hover:bg-light-surface-container p-gutter-xs rounded">
+            <span class="material-symbols-outlined text-[20px]">edit</span>
+          </button>
+        </div>
+
+        <!-- Wallet Quick Summary -->
+        <div class="bg-light-surface-container-low rounded p-gutter-sm flex items-center justify-between">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">account_balance_wallet</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-navy">کیف پول:</span>
+          </div>
+          <span id="sidebar-wallet-balance" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">۱۲,۵۰۰,۰۰۰ تومان</span>
+        </div>
+
+        <!-- Panel Menu Items -->
+        <nav aria-label="منوی پنل کاربری" class="flex flex-col gap-gutter-xs">
+          <button type="button" data-panel-tab="dashboard" class="panel-nav-btn w-full flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded bg-light-secondary-container text-light-primary font-label text-label-lg text-right">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span>داشبورد</span>
+          </button>
+          <button type="button" data-panel-tab="orders" class="panel-nav-btn w-full flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container font-body text-body-md text-right">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory_2</span>
+              <span>سفارش‌های من</span>
+            </span>
+            <span class="px-gutter-xs py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">۳</span>
+          </button>
+          <button type="button" data-panel-tab="profile" class="panel-nav-btn w-full flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container font-body text-body-md text-right">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+            <span>اطلاعات شخصی و ویرایش</span>
+          </button>
+          <button type="button" data-panel-tab="addresses" class="panel-nav-btn w-full flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container font-body text-body-md text-right">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">location_on</span>
+            <span>مدیریت آدرس‌ها</span>
+          </button>
+          <button type="button" data-panel-tab="wishlist" class="panel-nav-btn w-full flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container font-body text-body-md text-right">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+            <span>علاقه‌مندی‌ها</span>
+          </button>
+          <button type="button" data-panel-tab="compared" class="panel-nav-btn w-full flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container font-body text-body-md text-right">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">compare_arrows</span>
+            <span>محصولات مقایسه‌شده</span>
+          </button>
+          <button type="button" data-panel-tab="reviews" class="panel-nav-btn w-full flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container font-body text-body-md text-right">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">rate_review</span>
+            <span>نظرات من</span>
+          </button>
+          <button type="button" data-panel-tab="questions" class="panel-nav-btn w-full flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container font-body text-body-md text-right">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">help</span>
+            <span>پرسش‌های من</span>
+          </button>
+          <button type="button" data-panel-tab="wallet" class="panel-nav-btn w-full flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container font-body text-body-md text-right">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance_wallet</span>
+            <span>کیف پول و تراکنش‌ها</span>
+          </button>
+          <button type="button" data-panel-tab="tickets" class="panel-nav-btn w-full flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container font-body text-body-md text-right">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">support_agent</span>
+            <span>تیکت پشتیبانی</span>
+          </button>
+          <button type="button" id="logout-btn" class="w-full flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-discount hover:bg-light-error-container font-label text-label-lg text-right mt-gutter-sm border-t border-light-outline-variant pt-gutter-sm">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">logout</span>
+            <span>خروج از حساب کاربری</span>
+          </button>
+        </nav>
+      </aside>
+
+      <!-- Main Panel Content Area (9 Columns) -->
+      <section class="lg:col-span-9 flex flex-col gap-gutter-lg">
+
+        <!-- 1. Dashboard Section -->
+        <div id="panel-dashboard" class="panel-section flex flex-col gap-gutter-lg">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-navy mb-gutter-md">خلاصه حساب کاربری</h1>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+              <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-sm">
+                <div class="w-11 h-11 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">local_shipping</span>
+                </div>
+                <div>
+                  <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy tabular-nums block">۱ سفارش</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">در حال ارسال</span>
+                </div>
+              </div>
+
+              <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-sm">
+                <div class="w-11 h-11 rounded-md bg-success text-on-success flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">task_alt</span>
+                </div>
+                <div>
+                  <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy tabular-nums block">۴ سفارش</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">تحویل‌شده</span>
+                </div>
+              </div>
+
+              <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-sm">
+                <div class="w-11 h-11 rounded-md bg-light-secondary-container text-light-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">account_balance_wallet</span>
+                </div>
+                <div>
+                  <span id="dash-wallet-val" data-design-text-token="title-md" class="font-title text-title-md text-navy tabular-nums block">۱۲,۵۰۰,۰۰۰ تومان</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">موجودی کیف پول</span>
+                </div>
+              </div>
+
+              <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-sm">
+                <div class="w-11 h-11 rounded-md bg-light-error-container text-discount flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">favorite</span>
+                </div>
+                <div>
+                  <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy tabular-nums block">۲ گوشی</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">لیست علاقه‌مندی‌ها</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Latest Order Snapshot -->
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-navy">آخرین سفارش فعال</h2>
+              <button type="button" data-panel-tab="orders" class="font-label text-label-lg text-light-primary hover:underline">مشاهده همه سفارش‌ها</button>
+            </div>
+            <div class="p-gutter-md rounded-md border border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsBko-swf-CWWcc6UTOnucbVKNjkhtjvF-jHcV9_Ii86mHVtfk64kZcOes6ILH6sY0Pt-RVLOD5MaT6OXOQnJtKLj6YMzQ6ztlLjRvcqo9jmgTr7cUrUPuy6HyNT_FtB7uxstmNDp3foKfBAUTYYH-Eo1UIbbXQV-rWzP4iSfZyu_JTS0xaAE6yT4b8lVpaUeUFDhTXMccqI3MODgqiYc7WRt-afmrSK4npFy4Ig2fMzh5ak8Ncd8myDw3OJSZnTPp" alt="Samsung Galaxy S26 Ultra" class="w-16 h-16 object-contain rounded bg-light-surface-container-low p-1" data-stitch-original-src="771b7f259f5c918a===../../images/phone_galaxy_s26_ultra.jpg">
+                <div>
+                  <div class="flex items-center gap-gutter-sm mb-gutter-xs">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">AM-405812</span>
+                    <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-primary font-label text-label-sm">ارسال‌شده</span>
+                  </div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-navy">گوشی موبایل سامسونگ مدل Galaxy S26 Ultra ۲۵۶ گیگابایت</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">تاریخ ثبت: ۲۷ آذر ۱۴۰۵ | کد رهگیری پستی: ۵۵۴۹۱۰۲۹۸۸۴۱۱</p>
+                </div>
+              </div>
+              <div class="flex flex-col items-end gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-navy tabular-nums">۱۳۴,۹۰۰,۰۰۰ تومان</span>
+                <button type="button" data-panel-tab="orders" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md">پیگیری مرسوله</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. My Orders Section -->
+        <div id="panel-orders" hidden class="panel-section bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">سفارش‌های من و پیگیری مرسوله</h2>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <button type="button" data-order-filter="all" class="order-filter-btn px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md">همه</button>
+              <button type="button" data-order-filter="pending" class="order-filter-btn px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-md">در انتظار پرداخت</button>
+              <button type="button" data-order-filter="shipped" class="order-filter-btn px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-md">ارسال‌شده</button>
+              <button type="button" data-order-filter="delivered" class="order-filter-btn px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-md">تحویل‌شده</button>
+              <button type="button" data-order-filter="returned" class="order-filter-btn px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-md">لغوشده / مرجوعی</button>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md" id="orders-list">
+            <!-- Order 1: Shipped -->
+            <article data-order-status="shipped" class="order-card border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-mono text-mono-sm text-navy">کد سفارش: AM-405812</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">۲۷ آذر ۱۴۰۵</span>
+                </div>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-primary font-label text-label-sm">ارسال‌شده (در مسیر تحویل)</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsBko-swf-CWWcc6UTOnucbVKNjkhtjvF-jHcV9_Ii86mHVtfk64kZcOes6ILH6sY0Pt-RVLOD5MaT6OXOQnJtKLj6YMzQ6ztlLjRvcqo9jmgTr7cUrUPuy6HyNT_FtB7uxstmNDp3foKfBAUTYYH-Eo1UIbbXQV-rWzP4iSfZyu_JTS0xaAE6yT4b8lVpaUeUFDhTXMccqI3MODgqiYc7WRt-afmrSK4npFy4Ig2fMzh5ak8Ncd8myDw3OJSZnTPp" alt="Galaxy S26 Ultra" class="w-16 h-16 object-contain rounded bg-light-surface-container-low p-1" data-stitch-original-src="771b7f259f5c918a===../../images/phone_galaxy_s26_ultra.jpg">
+                  <div>
+                    <p class="font-title text-title-md text-navy">Samsung Galaxy S26 Ultra 256GB — مشکی تیتانیوم</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">کد رهگیری: ۵۵۴۹۱۰۲۹۸۸۴۱۱ | گارانتی ۱۸ ماهه</p>
+                  </div>
+                </div>
+                <span class="font-title text-title-md text-navy tabular-nums">۱۳۴,۹۰۰,۰۰۰ تومان</span>
+              </div>
+              <!-- Order Progress Stepper -->
+              <div class="grid grid-cols-4 gap-gutter-xs pt-gutter-sm">
+                <div class="flex flex-col gap-1">
+                  <div class="h-1.5 rounded-full bg-light-primary"></div>
+                  <span class="font-label text-label-sm text-light-primary">پرداخت‌شده</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <div class="h-1.5 rounded-full bg-light-primary"></div>
+                  <span class="font-label text-label-sm text-light-primary">در حال آماده‌سازی</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <div class="h-1.5 rounded-full bg-light-primary"></div>
+                  <span class="font-label text-label-sm text-light-primary">ارسال‌شده</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <div class="h-1.5 rounded-full bg-light-surface-container-high"></div>
+                  <span class="font-label text-label-sm text-light-outline">تحویل‌شده</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Order 2: Delivered -->
+            <article data-order-status="delivered" class="order-card border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-mono text-mono-sm text-navy">کد سفارش: AM-398210</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">۱۲ آذر ۱۴۰۵</span>
+                </div>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-success text-on-success font-label text-label-sm">تحویل‌شده</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBiuGqNrzxoRoPdqhCHxpChS8xlMfP2D32K2MHE0CehH3sMQ_K9iZaf7nFNRprO9kAY403UMfIBHFcW3AYUcJA7hHHm4QdUDUYD64xVZfsPrs7w6emhGoveP9fLZEWAuiEtjZSTocfsz8UCN3PC4OhLnLGTJCI5Ix41qd82DIqHi6YI1GQhF8sXWfiYk8riKCU5-6PUHnLHHTfgjBp39iPjZVHCpI8B0oNM4tE4xGgx-NBp3uY5aD0kCjNVmg" alt="Poco X8 Pro" class="w-16 h-16 object-contain rounded bg-light-surface-container-low p-1" data-stitch-original-src="fc25a173ceca50df===../../images/phone_poco_x8_pro.jpg">
+                  <div>
+                    <p class="font-title text-title-md text-navy">Xiaomi Poco X8 Pro 512GB — آبی یخی</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">تحویل داده‌شده به گیرنده در تهران</p>
+                  </div>
+                </div>
+                <span class="font-title text-title-md text-navy tabular-nums">۱۷۵,۲۹۹,۰۰۰ تومان</span>
+              </div>
+            </article>
+
+            <!-- Order 3: Pending Payment -->
+            <article data-order-status="pending" class="order-card border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-mono text-mono-sm text-navy">کد سفارش: AM-406104</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">۲۸ آذر ۱۴۰۵</span>
+                </div>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-warning text-on-warning font-label text-label-sm">در انتظار پرداخت</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDduhbgnyiZsoYPM21n9Gc1lPibrJ7iu6KRjgW7qPkOHaadHAbD2joRGQGSuzZTQkkelMRAxJD5PJomnowwPbpOD6Hid8Cgn1Y8yZjo9JGyhlz5bS612XdJOkQbfIzmwvDOcMYjXdQ5S6TONNpmaXYhupZG5U0pijwT9WAqJzXOzwRcWL5JW3b-tw_y326SsfStQ2h9J6ypDr4LHLVoNJ757HwTloLn1gaVRTIVdbZc4JtgrMMsM5Uc8vB-" alt="Galaxy A56" class="w-16 h-16 object-contain rounded bg-light-surface-container-low p-1" data-stitch-original-src="919d9a3addb27b7c===../../images/phone_galaxy_a56.jpg">
+                  <div>
+                    <p class="font-title text-title-md text-navy">Samsung Galaxy A56 5G 256GB — سرمه‌ای</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">رزرو در انتظار تکمیل پرداخت اینترنتی</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="font-title text-title-md text-navy tabular-nums">۳۴,۲۰۰,۰۰۰ تومان</span>
+                  <button type="button" class="pay-order-btn px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md">پرداخت آنلاین</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 3. Personal Info & Edit Profile -->
+        <div id="panel-profile" hidden class="panel-section bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">اطلاعات شخصی و ویرایش پروفایل</h2>
+          <form id="profile-form" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="prof-name" class="font-label text-label-md text-navy">نام و نام خانوادگی</label>
+              <input id="prof-name" type="text" value="امیرحسین رضایی" class="rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-sm text-body-md text-navy focus:border-light-primary focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="prof-mobile" class="font-label text-label-md text-navy">شماره موبایل</label>
+              <input id="prof-mobile" type="tel" value="۰۹۱۲۳۴۵۶۷۸۹" class="rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-sm text-body-md text-navy tabular-nums focus:border-light-primary focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="prof-email" class="font-label text-label-md text-navy">ایمیل</label>
+              <input id="prof-email" type="email" value="amir.rezaei@mail.ir" class="rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-sm text-body-md text-navy focus:border-light-primary focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="prof-nid" class="font-label text-label-md text-navy">کد ملی (جهت ثبت رجیستری و فاکتور رسمی)</label>
+              <input id="prof-nid" type="text" value="۰۰۱۸۴۵۲۳۹۱" class="rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-sm text-body-md text-navy tabular-nums focus:border-light-primary focus:ring-0">
+            </div>
+            <div class="md:col-span-2 flex justify-end pt-gutter-sm">
+              <button type="submit" class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">ذخیره تغییرات پروفایل</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- 4. Addresses Management -->
+        <div id="panel-addresses" hidden class="panel-section bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">مدیریت آدرس‌های ارسال</h2>
+            <button type="button" id="toggle-add-address" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md">افزودن آدرس جدید</button>
+          </div>
+          <form id="add-address-form" hidden class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant grid grid-cols-1 md:grid-cols-2 gap-gutter-sm">
+            <input id="new-addr-title" type="text" placeholder="عنوان آدرس (مثلاً محل کار)" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-body-md">
+            <input id="new-addr-postal" type="text" placeholder="کد پستی ۱۰ رقمی" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-body-md">
+            <input id="new-addr-full" type="text" placeholder="نشانی کامل پستی" class="md:col-span-2 rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-body-md">
+            <div class="md:col-span-2 flex justify-end">
+              <button type="submit" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md">ثبت آدرس</button>
+            </div>
+          </form>
+          <div id="addresses-list" class="flex flex-col gap-gutter-sm">
+            <div class="p-gutter-md rounded-md border border-light-primary bg-light-surface-container-low flex items-start justify-between gap-gutter-md">
+              <div>
+                <div class="flex items-center gap-gutter-sm mb-gutter-xs">
+                  <span class="font-title text-title-md text-navy">منزل (پیش‌فرض)</span>
+                  <span class="px-gutter-xs py-0.5 rounded bg-light-primary text-light-on-primary font-label text-label-sm">تهران</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant">تهران، سعادت‌آباد، بلوار دریا، خیابان صراف‌های جنوبی، پلاک ۲۴، واحد ۶</p>
+                <p class="font-body text-body-sm text-light-outline mt-1 tabular-nums">کد پستی: ۱۹۹۸۸۴۵۱۱۱ | گیرنده: امیرحسین رضایی</p>
+              </div>
+              <button type="button" class="remove-addr-btn text-discount hover:underline font-label text-label-sm">حذف</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Wishlist -->
+        <div id="panel-wishlist" hidden class="panel-section bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">گوشی‌های مورد علاقه من</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <article class="border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbNndpcuN1dPZ8vmBmUlFir5LkwPLvmKk3K7BJp3eEvzfY_TxGb9e1ivbYRxpwlgGma2lCcoGYuRzwedCNLAt7ffl6_ewqgAiBs_JYi4UPxkeRsRejg2r9lwi_Vs4lH8gO9pn3zmGUiYSwyn6WFBjHtqxPr8C2wI2pfRMvSUg-jq9mCk_Y5SB8cBUMdCboY_wqD89e9GmPqzfoZB2jSmBCrPMOf_O5wcDR9WzzDl4YJfZEjVAd2mM68QYvmWk" alt="iPhone 17 Pro Max" class="w-20 h-20 object-contain rounded bg-light-surface-container-low p-1" data-stitch-original-src="b92a78442aa78015===../../images/phone_iphone_17_pro.jpg">
+              <div class="flex-1">
+                <h3 class="font-title text-title-md text-navy">Apple iPhone 17 Pro Max 256GB</h3>
+                <p class="font-label text-label-lg text-light-primary tabular-nums my-1">۵۷۸,۷۴۹,۰۰۰ تومان</p>
+                <button type="button" data-product-name="iPhone 17 Pro Max 256GB" data-product-price="۵۷۸,۷۴۹,۰۰۰ تومان" class="add-to-cart-btn px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-sm">افزودن به سبد خرید</button>
+              </div>
+            </article>
+            <article class="border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKuJN14Y_qbRMMWCO0vv2iuubcfob6iV34Ofdk_YowwFtBAlAKyNVABkH6jtmK8SNFwAc09vIYkxZvkPmK97RsSM_wBDyFtEeZrmBo_K8V0EeukhAyWRHeu9kxCaXVVlDGFs7JqQsb02iaYy10eQsozwXp-a8fyhQFdAfFuRzg8nzkJdogyE7RBVD6pLgEv9U62byIU1NsU1anePIonuMsha-jdbCR9CkWkUs_VFefzUTrpMlRokrfTO0ahbBAmg" alt="Xiaomi 15 Ultra" class="w-20 h-20 object-contain rounded bg-light-surface-container-low p-1" data-stitch-original-src="159a162c1d1cc74d===../../images/phone_xiaomi_15_ultra.jpg">
+              <div class="flex-1">
+                <h3 class="font-title text-title-md text-navy">Xiaomi 15 Ultra 512GB</h3>
+                <p class="font-label text-label-lg text-light-primary tabular-nums my-1">۹۶,۴۰۰,۰۰۰ تومان</p>
+                <button type="button" data-product-name="Xiaomi 15 Ultra 512GB" data-product-price="۹۶,۴۰۰,۰۰۰ تومان" class="add-to-cart-btn px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-sm">افزودن به سبد خرید</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 6. Compared Products -->
+        <div id="panel-compared" hidden class="panel-section bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">محصولات مقایسه‌شده اخیر</h2>
+          <div class="overflow-x-auto">
+            <table class="w-full text-right border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant">
+                  <th class="py-gutter-sm px-gutter-md font-label text-label-md text-light-on-surface-variant">ویژگی</th>
+                  <th class="py-gutter-sm px-gutter-md font-title text-title-md text-navy">iPhone 17 Pro Max</th>
+                  <th class="py-gutter-sm px-gutter-md font-title text-title-md text-navy">Galaxy S26 Ultra</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant text-body-md">
+                <tr>
+                  <td class="py-gutter-sm px-gutter-md text-light-on-surface-variant">حافظه و رم</td>
+                  <td class="py-gutter-sm px-gutter-md text-navy">۲۵۶ گیگ | رم ۱۲</td>
+                  <td class="py-gutter-sm px-gutter-md text-navy">۲۵۶ گیگ | رم ۱۲</td>
+                </tr>
+                <tr>
+                  <td class="py-gutter-sm px-gutter-md text-light-on-surface-variant">دوربین اصلی</td>
+                  <td class="py-gutter-sm px-gutter-md text-navy">۴۸ مگاپیکسل سه‌گانه</td>
+                  <td class="py-gutter-sm px-gutter-md text-light-primary font-label">۲۰۰ مگاپیکسل چهارگانه</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 7. My Reviews -->
+        <div id="panel-reviews" hidden class="panel-section bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">نظرات ثبت‌شده من</h2>
+          <div class="border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-title text-title-md text-navy">Xiaomi Poco X8 Pro 512GB</span>
+              <span class="px-gutter-sm py-0.5 rounded-full bg-success text-on-success font-label text-label-sm">تایید شده</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant">سرعت شارژ ۹۰ وات و کیفیت صفحه نمایش در این رده قیمتی فوق‌العاده است. ارسال امیر موبایل هم همان روز انجام شد.</p>
+          </div>
+        </div>
+
+        <!-- 8. My Questions -->
+        <div id="panel-questions" hidden class="panel-section bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">پرسش‌های من</h2>
+          <div class="border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <p class="font-title text-title-md text-navy">آیا آیفون ۱۷ پرو مکس پارت نامبر ZAA دارای کد رجیستری همتا روی جعبه است؟</p>
+            <div class="p-gutter-sm rounded bg-light-surface-container-low">
+              <span class="font-label text-label-sm text-light-primary block mb-1">پاسخ کارشناس امیر موبایل:</span>
+              <p class="font-body text-body-sm text-light-on-surface-variant">بله، تمامی گوشی‌های اپل با رجیستری قانونی همتا و کد فعال‌سازی اختصاصی به نام خریدار ارسال می‌شوند.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Wallet -->
+        <div id="panel-wallet" hidden class="panel-section bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">کیف پول امیر موبایل</h2>
+          <div class="p-gutter-md rounded-md bg-light-primary text-light-on-primary flex flex-wrap items-center justify-between gap-gutter-md">
+            <div>
+              <span class="font-body text-body-sm text-light-secondary-container block">موجودی قابل استفاده</span>
+              <span id="wallet-main-balance" class="font-headline text-headline-lg tabular-nums">۱۲,۵۰۰,۰۰۰ تومان</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" data-topup="5000000" class="wallet-topup-btn px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-primary font-label text-label-md">+ ۵ میلیون تومان</button>
+              <button type="button" data-topup="10000000" class="wallet-topup-btn px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-primary font-label text-label-md">+ ۱۰ میلیون تومان</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. Support Tickets -->
+        <div id="panel-tickets" hidden class="panel-section bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">تیکت پشتیبانی</h2>
+          <form id="ticket-form" class="flex flex-col gap-gutter-sm p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant">
+            <input id="ticket-subject" type="text" placeholder="موضوع تیکت (مثلاً استعلام کد رجیستری سفارش)" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-body-md">
+            <textarea id="ticket-body" rows="3" placeholder="شرح پیام شما..." class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-body-md"></textarea>
+            <div class="flex justify-end">
+              <button type="submit" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md">ارسال تیکت جدید</button>
+            </div>
+          </form>
+          <div id="tickets-list" class="flex flex-col gap-gutter-sm">
+            <div class="p-gutter-md rounded-md border border-light-outline-variant flex items-center justify-between">
+              <div>
+                <p class="font-title text-title-md text-navy">درخواست فاکتور رسمی برای سفارش AM-398210</p>
+                <span class="font-body text-body-sm text-light-on-surface-variant">شماره تیکت: TK-9041 | پاسخ داده‌شده</span>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-full bg-success text-on-success font-label text-label-sm">بسته‌شده</span>
+            </div>
+          </div>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast-notification" hidden role="status" class="fixed bottom-6 left-6 z-50 bg-navy text-light-inverse-on-surface px-gutter-lg py-gutter-sm rounded-md flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-[20px] text-light-inverse-primary" aria-hidden="true">check_circle</span>
+    <span id="toast-message" data-design-text-token="label-lg" class="font-label text-label-lg">تغییرات ذخیره شد</span>
+  </div>
+
+  <!-- Shared Footer -->
+  <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant mt-section pb-24">
+    <div class="max-w-[1360px] mx-auto px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-sm text-body-sm text-light-on-surface-variant">
+      <span>تمامی حقوق مادی و معنوی این وب‌سایت متعلق به فروشگاه تخصصی AMIR MOBILE | امیر موبایل است.</span>
+      <span class="font-mono text-mono-sm">AMIR MOBILE v1.0</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      function toPersianDigits(num) {
+        var str = String(num);
+        var persian = ['۰','۱','۲','۳','۴','۵','۶','۷','۸','۹'];
+        return str.replace(/\d/g, function (d) { return persian[d]; });
+      }
+      function formatToman(n) {
+        return toPersianDigits(Number(n).toLocaleString('en-US')) + ' تومان';
+      }
+
+      var toast = document.getElementById('toast-notification');
+      var toastMsg = document.getElementById('toast-message');
+      var toastTimer = null;
+      function showToast(msg) {
+        if (!toast || !toastMsg) return;
+        toastMsg.textContent = msg;
+        toast.hidden = false;
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.hidden = true; }, 2600);
+      }
+
+      // Panel Tab Switching
+      function openPanelTab(tabId) {
+        document.querySelectorAll('.panel-section').forEach(function (sec) {
+          sec.hidden = sec.id !== 'panel-' + tabId;
+        });
+        document.querySelectorAll('.panel-nav-btn').forEach(function (btn) {
+          var active = btn.getAttribute('data-panel-tab') === tabId;
+          btn.classList.toggle('bg-light-secondary-container', active);
+          btn.classList.toggle('text-light-primary', active);
+          btn.classList.toggle('font-label', active);
+          btn.classList.toggle('text-light-on-surface-variant', !active);
+        });
+      }
+      document.querySelectorAll('[data-panel-tab]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          openPanelTab(btn.getAttribute('data-panel-tab'));
+        });
+      });
+      document.querySelectorAll('[data-panel-link]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          openPanelTab(btn.getAttribute('data-panel-link'));
+        });
+      });
+
+      // Order Status Filtering
+      document.querySelectorAll('.order-filter-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var f = btn.getAttribute('data-order-filter');
+          document.querySelectorAll('.order-filter-btn').forEach(function (b) {
+            b.classList.remove('bg-light-primary', 'text-light-on-primary');
+            b.classList.add('bg-light-surface-container', 'text-light-on-surface-variant');
+          });
+          btn.classList.add('bg-light-primary', 'text-light-on-primary');
+          btn.classList.remove('bg-light-surface-container', 'text-light-on-surface-variant');
+          document.querySelectorAll('.order-card').forEach(function (card) {
+            card.hidden = (f !== 'all' && card.getAttribute('data-order-status') !== f);
+          });
+        });
+      });
+
+      // Profile Save
+      var profileForm = document.getElementById('profile-form');
+      if (profileForm) {
+        profileForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var nameVal = document.getElementById('prof-name').value.trim();
+          if (nameVal) document.getElementById('sidebar-user-name').textContent = nameVal;
+          showToast('اطلاعات پروفایل با موفقیت به‌روزرسانی شد');
+        });
+      }
+
+      // Addresses Add / Remove
+      var toggleAddr = document.getElementById('toggle-add-address');
+      var addAddrForm = document.getElementById('add-address-form');
+      if (toggleAddr && addAddrForm) {
+        toggleAddr.addEventListener('click', function () {
+          addAddrForm.hidden = !addAddrForm.hidden;
+        });
+        addAddrForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var t = document.getElementById('new-addr-title').value.trim() || 'آدرس جدید';
+          var f = document.getElementById('new-addr-full').value.trim();
+          if (!f) return;
+          var card = document.createElement('div');
+          card.className = 'p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-low flex items-start justify-between gap-gutter-md';
+          card.innerHTML = '<div><span class="font-title text-title-md text-navy block mb-1">' + t + '</span><p class="font-body text-body-md text-light-on-surface-variant">' + f + '</p></div><button type="button" class="remove-addr-btn text-discount hover:underline font-label text-label-sm">حذف</button>';
+          document.getElementById('addresses-list').appendChild(card);
+          addAddrForm.reset();
+          addAddrForm.hidden = true;
+          showToast('آدرس جدید ثبت شد');
+        });
+      }
+      document.addEventListener('click', function (e) {
+        if (e.target.classList.contains('remove-addr-btn')) {
+          e.target.closest('div').remove();
+          showToast('آدرس حذف شد');
+        }
+      });
+
+      // Wallet Top-Up
+      var walletBalance = 12500000;
+      document.querySelectorAll('.wallet-topup-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          walletBalance += Number(btn.getAttribute('data-topup'));
+          var formatted = formatToman(walletBalance);
+          document.getElementById('wallet-main-balance').textContent = formatted;
+          document.getElementById('sidebar-wallet-balance').textContent = formatted;
+          document.getElementById('dash-wallet-val').textContent = formatted;
+          showToast('کیف پول شما شارژ شد');
+        });
+      });
+
+      // Support Ticket Submit
+      var ticketForm = document.getElementById('ticket-form');
+      if (ticketForm) {
+        ticketForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var subj = document.getElementById('ticket-subject').value.trim();
+          if (!subj) return;
+          var el = document.createElement('div');
+          el.className = 'p-gutter-md rounded-md border border-light-outline-variant flex items-center justify-between';
+          el.innerHTML = '<div><p class="font-title text-title-md text-navy">' + subj + '</p><span class="font-body text-body-sm text-light-on-surface-variant">ثبت‌شده هم‌اکنون | در انتظار پاسخ کارشناس</span></div><span class="px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-primary font-label text-label-sm">باز</span>';
+          document.getElementById('tickets-list').prepend(el);
+          ticketForm.reset();
+          showToast('تیکت پشتیبانی ثبت شد');
+        });
+      }
+
+      // Phone + OTP Auth Gate & Session Persistence
+      var USER_STORAGE_KEY = 'amir_mobile_user';
+      var authGate = document.getElementById('auth-gate');
+      var panelWorkspace = document.getElementById('user-panel-workspace');
+      var phoneForm = document.getElementById('auth-phone-form');
+      var otpForm = document.getElementById('auth-otp-form');
+      var phoneInput = document.getElementById('auth-phone-input');
+      var phoneError = document.getElementById('auth-phone-error');
+      var otpInput = document.getElementById('auth-otp-input');
+      var otpError = document.getElementById('auth-otp-error');
+      var otpPhoneDisplay = document.getElementById('auth-otp-phone-display');
+      var changePhoneBtn = document.getElementById('auth-change-phone-btn');
+      var timerWrap = document.getElementById('auth-otp-timer-wrap');
+      var timerEl = document.getElementById('auth-otp-timer');
+      var resendBtn = document.getElementById('auth-resend-btn');
+      var headerUserLabel = document.getElementById('header-user-label');
+      var sidebarPhoneEl = document.getElementById('sidebar-user-phone');
+      var otpInterval = null;
+      var pendingPhone = '';
+
+      function toEnDigits(str) {
+        var persian = '۰۱۲۳۴۵۶۷۸۹';
+        return String(str || '').replace(/[۰-۹]/g, function (d) {
+          return String(persian.indexOf(d));
+        });
+      }
+
+      function loadUser() {
+        try {
+          var raw = localStorage.getItem(USER_STORAGE_KEY);
+          return raw ? JSON.parse(raw) : null;
+        } catch (e) { return null; }
+      }
+
+      function saveUser(user) {
+        try {
+          if (user) localStorage.setItem(USER_STORAGE_KEY, JSON.stringify(user));
+          else localStorage.removeItem(USER_STORAGE_KEY);
+        } catch (e) {}
+      }
+
+      function startOtpTimer() {
+        clearInterval(otpInterval);
+        var secs = 120;
+        if (timerWrap) timerWrap.hidden = false;
+        if (resendBtn) resendBtn.hidden = true;
+        otpInterval = setInterval(function () {
+          secs--;
+          if (secs <= 0) {
+            clearInterval(otpInterval);
+            if (timerWrap) timerWrap.hidden = true;
+            if (resendBtn) resendBtn.hidden = false;
+            return;
+          }
+          var m = String(Math.floor(secs / 60)).padStart(2, '0');
+          var s = String(secs % 60).padStart(2, '0');
+          if (timerEl) timerEl.textContent = toPersianDigits(m + ':' + s);
+        }, 1000);
+      }
+
+      function applyAuthUI(user) {
+        var loggedIn = !!(user && user.phone);
+        if (authGate) authGate.hidden = loggedIn;
+        if (panelWorkspace) panelWorkspace.hidden = !loggedIn;
+        if (headerUserLabel) headerUserLabel.textContent = loggedIn ? (user.name || 'امیرحسین رضایی') : 'ورود | ثبت‌نام';
+        if (loggedIn && sidebarPhoneEl) sidebarPhoneEl.textContent = toPersianDigits(user.phone);
+      }
+
+      if (phoneForm) {
+        phoneForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var val = toEnDigits(phoneInput ? phoneInput.value : '').replace(/\s+/g, '');
+          if (!/^09\d{9}$/.test(val)) {
+            if (phoneError) phoneError.hidden = false;
+            return;
+          }
+          if (phoneError) phoneError.hidden = true;
+          pendingPhone = val;
+          if (otpPhoneDisplay) otpPhoneDisplay.textContent = toPersianDigits(val);
+          phoneForm.hidden = true;
+          if (otpForm) otpForm.hidden = false;
+          if (otpInput) { otpInput.value = ''; otpInput.focus(); }
+          startOtpTimer();
+          showToast('کد تایید به شماره ' + toPersianDigits(val) + ' ارسال شد');
+        });
+      }
+
+      if (changePhoneBtn) {
+        changePhoneBtn.addEventListener('click', function () {
+          clearInterval(otpInterval);
+          if (otpForm) otpForm.hidden = true;
+          if (phoneForm) phoneForm.hidden = false;
+          if (phoneInput) phoneInput.focus();
+        });
+      }
+
+      if (resendBtn) {
+        resendBtn.addEventListener('click', function () {
+          startOtpTimer();
+          showToast('کد تایید مجدداً ارسال شد');
+        });
+      }
+
+      if (otpForm) {
+        otpForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var code = toEnDigits(otpInput ? otpInput.value : '').replace(/\D/g, '');
+          if (code.length < 4) {
+            if (otpError) otpError.hidden = false;
+            return;
+          }
+          if (otpError) otpError.hidden = true;
+          clearInterval(otpInterval);
+          var user = { phone: pendingPhone, name: 'امیرحسین رضایی' };
+          saveUser(user);
+          applyAuthUI(user);
+          showToast('ورود با موفقیت انجام شد');
+        });
+      }
+
+      applyAuthUI(loadUser());
+
+      // Logout
+      var logoutBtn = document.getElementById('logout-btn');
+      if (logoutBtn) {
+        logoutBtn.addEventListener('click', function () {
+          saveUser(null);
+          if (otpForm) otpForm.hidden = true;
+          if (phoneForm) phoneForm.hidden = false;
+          if (phoneInput) phoneInput.value = '';
+          applyAuthUI(null);
+          showToast('از حساب کاربری خارج شدید');
+        });
+      }
+
+      // Cart Sync (Empty by default)
+      var cart = [];
+      try {
+        var saved = localStorage.getItem('amir_mobile_cart');
+        if (saved) cart = JSON.parse(saved);
+      } catch (err) {}
+
+      var cartBtn = document.getElementById('cart-toggle-btn');
+      var cartPopover = document.getElementById('mini-cart-popover');
+      if (cartBtn && cartPopover) {
+        cartBtn.addEventListener('click', function () {
+          var isHidden = cartPopover.hidden;
+          cartPopover.hidden = !isHidden;
+          cartBtn.setAttribute('aria-expanded', String(isHidden));
+        });
+      }
+
+      function renderCart() {
+        var count = cart.reduce(function (s, i) { return s + i.qty; }, 0);
+        document.getElementById('cart-count-badge').textContent = toPersianDigits(count);
+        document.getElementById('mini-cart-total-items').textContent = toPersianDigits(count) + ' کالا';
+        document.getElementById('mini-cart-empty').hidden = count > 0;
+        document.getElementById('mini-cart-items').hidden = count === 0;
+        document.getElementById('mini-cart-footer').hidden = count === 0;
+      }
+      renderCart();
+
+      document.querySelectorAll('.add-to-cart-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var name = btn.getAttribute('data-product-name');
+          cart.push({ name: name, qty: 1 });
+          try { localStorage.setItem('amir_mobile_cart', JSON.stringify(cart)); } catch (err) {}
+          renderCart();
+          showToast(name + ' به سبد خرید اضافه شد');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

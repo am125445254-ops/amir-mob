@@ -1,0 +1,6 @@
+{
+  "name": "AMIR MOBILE | امیر موبایل",
+  "description": "فروشگاه تخصصی گوشی‌های هوشمند AMIR MOBILE با تضمین اصالت کالا، رجیستری قانونی همتا، مقایسه تخصصی و پنل کاربری کامل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
