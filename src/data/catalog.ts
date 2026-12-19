@@ -1,3 +1,11 @@
+import galaxyA56Img from '../assets/images/galaxy_a56_1797719870150.jpg';
+import galaxyS26UltraImg from '../assets/images/galaxy_s26_ultra_1797719870477.jpg';
+import heroFlagshipImg from '../assets/images/hero_flagship_1797719869240.jpg';
+import honorMagic7Img from '../assets/images/honor_magic_7_1797719871007.jpg';
+import iphone17ProImg from '../assets/images/iphone_17_pro_1797719867734.jpg';
+import pocoX8ProImg from '../assets/images/poco_x8_pro_1797719870118.jpg';
+import promoAccessoriesImg from '../assets/images/promo_accessories_1797719868999.jpg';
+import xiaomi15UltraImg from '../assets/images/xiaomi_15_ultra_1797719870044.jpg';
 import type {
   Address,
   Article,
@@ -11,22 +19,14 @@ import type {
 } from '../types/store';
 
 export const IMAGES = {
-  heroFlagship:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCWWjzloSf1RM4W8SJjLn_fy-yRNuXwBC43qf6D6aBlWbEk7dretdztSI4PECJ0NoEboB77UN-DCb97gF5Bnu-11fh1C3mqj_gDTt07qP0VfNlnoof-C3KFv3_XceITWykWMoyfWONnwMzvqxKe5PcxGR8D4z0VjAGpxInrsgXXCGxDAY3hqyeDXu7MkgYJgYB3aL59HhsH9O0b7pwhx1_vOJCdNfNwcA2ckjihZy_rngPOlOzkIRv-JyM10V9T',
-  promoAccessories:
-    'https://lh3.googleusercontent.com/aida/ALJJyrD2pJ6zkUQoHxdhQc3e8VrjkkZSweav-NxuEg3QHdyry7oqrtrLImjOYGvk9pxJcGmncFMH9YgmZ2o--aSo94kLMGVGN4XSeE9-yQKgfKxZsDu4QZle98Dijz85g_989AxyqftvL_NhzydVIzthEnAc4eBfTGG8tag2aGU-aAhJ2y7iI8x_nGHEBOwgmOTZipCOL9SJDrLMdNyk8HwqK_9KLPRoIulzCgi_rZI5QT5D4u6_uNOf-UhHqHKkSqeNqfapaxo',
-  iphone17Pro:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAbNndpcuN1dPZ8vmBmUlFir5LkwPLvmKk3K7BJp3eEvzfY_TxGb9e1ivbYRxpwlgGma2lCcoGYuRzwedCNLAt7ffl6_ewqgAiBs_JYi4UPxkeRsRejg2r9lwi_Vs4lH8gO9pn3zmGUiYSwyn6WFBjHtqxPr8C2wI2pfRMvSUg-jq9mCk_Y5SB8cBUMdCboY_wqD89e9GmPqzfoZB2jSmBCrPMOf_O5wcDR9WzzDl4YJfZEjVAd2mM68QYvmWk',
-  pocoX8Pro:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBiuGqNrzxoRoPdqhCHxpChS8xlMfP2D32K2MHE0CehH3sMQ_K9iZaf7nFNRprO9kAY403UMfIBHFcW3AYUcJA7hHHm4QdUDUYD64xVZfsPrs7w6emhGoveP9fLZEWAuiEtjZSTocfsz8UCN3PC4OhLnLGTJCI5Ix41qd82DIqHi6YI1GQhF8sXWfiYk8riKCU5-6PUHnLHHTfgjBp39iPjZVHCpI8B0oNM4tE4xGgx-NBp3uY5aD0kCjNVmg',
-  galaxyS26Ultra:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBsBko-swf-CWWcc6UTOnucbVKNjkhtjvF-jHcV9_Ii86mHVtfk64kZcOes6ILH6sY0Pt-RVLOD5MaT6OXOQnJtKLj6YMzQ6ztlLjRvcqo9jmgTr7cUrUPuy6HyNT_FtB7uxstmNDp3foKfBAUTYYH-Eo1UIbbXQV-rWzP4iSfZyu_JTS0xaAE6yT4b8lVpaUeUFDhTXMccqI3MODgqiYc7WRt-afmrSK4npFy4Ig2fMzh5ak8Ncd8myDw3OJSZnTPp',
-  xiaomi15Ultra:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCKuJN14Y_qbRMMWCO0vv2iuubcfob6iV34Ofdk_YowwFtBAlAKyNVABkH6jtmK8SNFwAc09vIYkxZvkPmK97RsSM_wBDyFtEeZrmBo_K8V0EeukhAyWRHeu9kxCaXVVlDGFs7JqQsb02iaYy10eQsozwXp-a8fyhQFdAfFuRzg8nzkJdogyE7RBVD6pLgEv9U62byIU1NsU1anePIonuMsha-jdbCR9CkWkUs_VFefzUTrpMlRokrfTO0ahbBAmg',
-  honorMagic7:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAL_c5Ylsv8xL7PxByDz39XoQF0aTOswdBLa_PRoL15P_emI7nqQxElgDfYw79hQsQ3ZXePXzGG3UqdJZuh_aNctsgLEWQ0n52VZwlt_v0FozwEJ1GQuM5OGnoQ792usiiaUJsNFkTBCvxEqkUkCcMHXGiP_VkKYD3TdHt1le0Nl8TLOR7db31YRzrI_Mb2dHhUivTNygzbAu5yTCaVUi3_6HqraEDqv4euemvK9mIp9vCeN0B9SalRpfcak9Q1',
-  galaxyA56:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDduhbgnyiZsoYPM21n9Gc1lPibrJ7iu6KRjgW7qPkOHaadHAbD2joRGQGSuzZTQkkelMRAxJD5PJomnowwPbpOD6Hid8Cgn1Y8yZjo9JGyhlz5bS612XdJOkQbfIzmwvDOcMYjXdQ5S6TONNpmaXYhupZG5U0pijwT9WAqJzXOzwRcWL5JW3b-tw_y326SsfStQ2h9J6ypDr4LHLVoNJ757HwTloLn1gaVRTIVdbZc4JtgrMMsM5Uc8vB-',
+  heroFlagship: heroFlagshipImg,
+  promoAccessories: promoAccessoriesImg,
+  iphone17Pro: iphone17ProImg,
+  pocoX8Pro: pocoX8ProImg,
+  galaxyS26Ultra: galaxyS26UltraImg,
+  xiaomi15Ultra: xiaomi15UltraImg,
+  honorMagic7: honorMagic7Img,
+  galaxyA56: galaxyA56Img,
 } as const;
 
 export const BRANDS = [

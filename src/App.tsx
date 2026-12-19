@@ -42,15 +42,44 @@ import type {
   WalletTransaction,
 } from './types/store';
 
-function loadStorage<T>(key: string, fallback: T): T {
+function loadStorage<T>(
+  key: string,
+  fallback: T,
+  isValid?: (value: unknown) => value is T
+): T {
   try {
     const raw = localStorage.getItem(key);
     if (!raw) return fallback;
-    return JSON.parse(raw) as T;
+    const parsed: unknown = JSON.parse(raw);
+    if (isValid) {
+      return isValid(parsed) ? parsed : fallback;
+    }
+    return parsed as T;
   } catch {
     return fallback;
   }
 }
+
+const isString = (v: unknown): v is string => typeof v === 'string' && v.trim().length > 0;
+const isArray = <T,>(v: unknown): v is T[] => Array.isArray(v);
+const isFiniteNumber = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v);
+const isCartArray = (v: unknown): v is CartItem[] =>
+  Array.isArray(v) &&
+  v.every(
+    (item) =>
+      typeof item === 'object' &&
+      item !== null &&
+      typeof (item as CartItem).productId === 'string' &&
+      typeof (item as CartItem).name === 'string' &&
+      isFiniteNumber((item as CartItem).price) &&
+      isFiniteNumber((item as CartItem).qty)
+  );
+const isUserProfileOrNull = (v: unknown): v is UserProfile | null => {
+  if (v === null) return true;
+  if (typeof v !== 'object') return false;
+  const obj = v as Record<string, unknown>;
+  return typeof obj.phone === 'string' && typeof obj.name === 'string';
+};
 
 function saveStorage<T>(key: string, value: T) {
   try {
@@ -64,42 +93,48 @@ export default function App() {
   const [view, setView] = useState<AppView>('home');
   const [panelTab, setPanelTab] = useState<PanelTab>('dashboard');
   const [selectedBrand, setSelectedBrand] = useState<string>('All');
-  const [city, setCity] = useState<string>(() => loadStorage('amir_mobile_city', 'تهران'));
+  const [city, setCity] = useState<string>(() =>
+    loadStorage('amir_mobile_city', 'تهران', isString)
+  );
 
   const [user, setUser] = useState<UserProfile | null>(() =>
-    loadStorage<UserProfile | null>('amir_mobile_user', null)
+    loadStorage<UserProfile | null>('amir_mobile_user', null, isUserProfileOrNull)
   );
   const [cart, setCart] = useState<CartItem[]>(() =>
-    loadStorage<CartItem[]>('amir_mobile_cart', [])
+    loadStorage<CartItem[]>('amir_mobile_cart', [], isCartArray)
   );
   const [discountRate, setDiscountRate] = useState<number>(0);
 
   const [wishlistIds, setWishlistIds] = useState<string[]>(() =>
-    loadStorage<string[]>('amir_mobile_wishlist', INITIAL_WISHLIST_IDS)
+    loadStorage<string[]>('amir_mobile_wishlist', INITIAL_WISHLIST_IDS, isArray<string>)
   );
   const [compareIds, setCompareIds] = useState<string[]>(() =>
-    loadStorage<string[]>('amir_mobile_compare', INITIAL_COMPARE_IDS)
+    loadStorage<string[]>('amir_mobile_compare', INITIAL_COMPARE_IDS, isArray<string>)
   );
   const [orders, setOrders] = useState<Order[]>(() =>
-    loadStorage<Order[]>('amir_mobile_orders', INITIAL_ORDERS)
+    loadStorage<Order[]>('amir_mobile_orders', INITIAL_ORDERS, isArray<Order>)
   );
   const [addresses, setAddresses] = useState<Address[]>(() =>
-    loadStorage<Address[]>('amir_mobile_addresses', INITIAL_ADDRESSES)
+    loadStorage<Address[]>('amir_mobile_addresses', INITIAL_ADDRESSES, isArray<Address>)
   );
   const [reviews, setReviews] = useState<ReviewItem[]>(() =>
-    loadStorage<ReviewItem[]>('amir_mobile_reviews', INITIAL_REVIEWS)
+    loadStorage<ReviewItem[]>('amir_mobile_reviews', INITIAL_REVIEWS, isArray<ReviewItem>)
   );
   const [questions, setQuestions] = useState<QuestionItem[]>(() =>
-    loadStorage<QuestionItem[]>('amir_mobile_questions', INITIAL_QUESTIONS)
+    loadStorage<QuestionItem[]>('amir_mobile_questions', INITIAL_QUESTIONS, isArray<QuestionItem>)
   );
   const [walletBalance, setWalletBalance] = useState<number>(() =>
-    loadStorage<number>('amir_mobile_wallet', 12500000)
+    loadStorage<number>('amir_mobile_wallet', 12500000, isFiniteNumber)
   );
   const [walletTx, setWalletTx] = useState<WalletTransaction[]>(() =>
-    loadStorage<WalletTransaction[]>('amir_mobile_wallet_tx', INITIAL_WALLET_TX)
+    loadStorage<WalletTransaction[]>(
+      'amir_mobile_wallet_tx',
+      INITIAL_WALLET_TX,
+      isArray<WalletTransaction>
+    )
   );
   const [tickets, setTickets] = useState<SupportTicket[]>(() =>
-    loadStorage<SupportTicket[]>('amir_mobile_tickets', INITIAL_TICKETS)
+    loadStorage<SupportTicket[]>('amir_mobile_tickets', INITIAL_TICKETS, isArray<SupportTicket>)
   );
 
   // Modals & Drawers
